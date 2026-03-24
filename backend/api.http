@@ -1,0 +1,54 @@
+POST http://localhost:9080/register HTTP/1.1
+Content-Type: application/json
+
+{
+    "username":"shveta122",
+    "password":"shveta",
+    "email":"shveta122@gmail.com",
+    "name":"Shveta"
+}
+
+###
+POST http://localhost:9080/login HTTP/1.1
+Content-Type: application/json
+
+{
+    "email":"shveta122@gmail.com",
+    "password":"shveta"
+}
+
+###
+
+GET http://localhost:9080/get_user_and_prfile HTTP/1.1
+Content-Type: application/json
+
+{
+"token":"4ab164de960955334f3cd5ea7b11952354030497476569e9e68edeafef26c5d3"
+}
+
+###
+
+POST http://localhost:9080/update_profile_data HTTP/1.1
+Content-Type: application/json
+
+{
+    "token":"4ab164de960955334f3cd5ea7b11952354030497476569e9e68edeafef26c5d3",
+    "bio":"I am Shveta.",
+    "currentPost":"Software devloper",
+    "pastWork":
+    {
+      "company":"Microsoft",
+      "position":"Web devloper",
+      "Years":"1 years"
+    },
+    "education":
+    {
+      "school":"VKSU University",
+      "degree":"Bachelor's degree In Computer Science",
+      "fieldOfStudy":"Computer Science"
+    }
+
+}
+
+###
+GET http://localhost:9080/get_all_user_profile HTTP/1.1
